@@ -14,3 +14,4 @@ aws s3 cp /tmp/$BACKUP_NAME s3://$S3_BUCKET/
 rm /tmp/$BACKUP_NAME
 
 echo "Backup completed"
+# Project Completed
