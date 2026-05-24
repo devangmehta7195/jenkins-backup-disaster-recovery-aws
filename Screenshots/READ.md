@@ -2,25 +2,26 @@
 
 ### Architecture Workflow
 
-![Architecture Workflow](screenshots/architecture-workflow.png)
+![Architecture Workflow](architecture-workflow.png)
 
 ### Jenkins Dashboard
 
-![Jenkins Dashboard](screenshots/jenkins-dashboard.png)
+![Jenkins Dashboard](jenkins-dashboard.png)
 
 ### Jenkins Running on AWS EC2
 
-![Jenkins EC2](screenshots/jenkins-ec2-setup.png)
+![Jenkins EC2](jenkins-ec2-setup.png)
 
 ### AWS S3 Backup Storage
 
-![S3 Backup](screenshots/s3-backup-storage.png)
+![S3 Backup](s3-backup-storage.png)
 
 ### Automated Cron Backup Schedule
 
-![Cron Schedule](screenshots/cron-backup-schedule.png)
+![Cron Schedule](cron-backup-schedule-bash.png)
+![Cron Schedule](cron-backup-schedule-verify.png)
 
 ### Disaster Recovery Restore Process
 
-![Restore Process](screenshots/jenkins-restore-process.png)
+![Restore Process](jenkins-restore-process.png)
 
