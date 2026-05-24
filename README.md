@@ -48,3 +48,47 @@ To simulate a disaster, Jenkins data was deleted and then restored using the fol
 ✔ **Zero Data Loss**: All jobs and configs recovered successfully.  
 ✔ **Automated**: No manual intervention required for daily backups.  
 ✔ **Secure**: No AWS keys stored in code; handled by IAM Roles.
+
+---
+
+## 🧰 Technologies Used
+
+* Jenkins
+* AWS EC2
+* AWS S3
+* IAM Roles
+* Bash Scripting
+* Linux
+* Cron Jobs
+* AWS CLI
+
+---
+
+## 📂 Project Structure
+
+```bash
+.
+├── backup.sh
+├── README.md
+```
+
+---
+
+## 🚀 Key Features
+
+* Automated Jenkins backup to AWS S3
+* Disaster recovery restoration workflow
+* Timestamp-based backup versioning
+* IAM Role-based secure AWS authentication
+* Scheduled backup automation using Cron
+* Production-style operational workflow
+
+---
+
+## 🔮 Future Improvements
+
+* Add backup retention policy
+* Integrate CloudWatch monitoring
+* Add email notification for backup status
+* Automate restore validation testing
+* Dockerize Jenkins deployment
